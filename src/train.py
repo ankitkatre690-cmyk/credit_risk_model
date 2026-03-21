@@ -48,7 +48,7 @@ def train():
             best_score = score
             best_model = model
 
-    joblib.dump(best_model, "models/model.pkl")
+    joblib.dump(best_model, "models/loan_model.pkl")
 
 
 if __name__ == "__main__":

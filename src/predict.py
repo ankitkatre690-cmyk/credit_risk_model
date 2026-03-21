@@ -1,7 +1,7 @@
 import joblib
 import numpy as np
 
-model = joblib.load("models/model.pkl")
+model = joblib.load("models/loan_model.pkl")
 
 def predict(data):
 
